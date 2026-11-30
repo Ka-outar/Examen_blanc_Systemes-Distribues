@@ -68,6 +68,7 @@
 			<artifactId>axon-spring-boot-starter</artifactId>
 			<version>4.9.1</version>
 		</dependency>
+
 	</dependencies>
 
 	<build>
